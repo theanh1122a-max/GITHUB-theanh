@@ -11,3 +11,7 @@ This repo is used to practice version control, pull requests, and collaboration 
 1. Clone the repository
 2. Make your changes
 3. Open a pull request
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
